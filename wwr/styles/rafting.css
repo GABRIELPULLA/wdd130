@@ -206,7 +206,7 @@ footer {
 
 .map iframe {
     width: 100%;
-    max-width: 800px;
+    max-width: 300px;
     border: 0;
 }
 
@@ -257,4 +257,12 @@ footer {
     background-color: #f8f8f8;
     padding: 1rem;
     border-radius: 8px;
+}
+
+main h1 {
+    background-color: var(--accent1-color);
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin: 20px 0;
 }
