@@ -63,7 +63,7 @@ article {
     text-align: center;
     background-color: var(--accent1-color);
     color: white;
-    opacity: 0.8;
+    /* opacity: 0.8; */
 }
 
 .hero article {
@@ -73,7 +73,7 @@ article {
     right: 20px;
     background-color: var(--secondary-color);
     padding: 15px;
-    opacity: 0.9;
+    /* opacity: 0.9; */
 }
 
 .hero article img {
