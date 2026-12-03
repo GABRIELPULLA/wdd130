@@ -365,3 +365,7 @@ thead {
     text-decoration: none;
     border-radius: 6px;
 }
+
+.hero article h2 {
+    display: none;
+}
