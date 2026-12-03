@@ -66,6 +66,12 @@ article {
     /* opacity: 0.8; */
 }
 
+.hero article p {
+    color: #102027;
+    /* O usa #000000 */
+    font-weight: bold;
+}
+
 .hero article {
     position: absolute;
     bottom: 5px;
@@ -73,6 +79,7 @@ article {
     right: 20px;
     background-color: var(--secondary-color);
     padding: 15px;
+    font-weight: bold;
     /* opacity: 0.9; */
 }
 
